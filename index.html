@@ -305,7 +305,7 @@
               </div>
 
               <!-- Fallback / Center Coordinate Helper if browser blocks GPS in sandbox/iframe -->
-              <!--
+              <!-- Gokul
               <div id="gps-fallback-bar" class="hidden flex flex-wrap items-center justify-between gap-2 pt-1 text-xs">
                 <span class="text-slate-600">GPS permission blocked or unavailable?</span>
                 <button type="button" onclick="useCenterFallbackCoords()" class="font-semibold text-sip-orange hover:underline">
@@ -776,9 +776,11 @@
         </div>
 
         <div class="space-y-1">
+          <!-- Gokul
           <p class="text-sm font-bold text-slate-800">Scan with Phone Camera to Check-In</p>
           <p class="text-xs text-slate-500">Logs Local Time & GPS Coordinates automatically to Google Sheets</p>
         </div>
+          --!>
       </div>
 
       <!-- Modal Action Buttons (Hidden when printing) -->
@@ -891,6 +893,7 @@
     };
 
     const DEFAULT_STAFF = [
+      { id: 'SIP-PNP-00', name: 'ADMIN', role: 'Admin', active: true },
       { id: 'SIP-PNP-01', name: 'SIN', role: 'Center Head', active: true },
       { id: 'SIP-PNP-02', name: 'THE', role: 'Course Instructor', active: true },
       { id: 'SIP-PNP-03', name: 'NIT', role: 'Course Instructor', active: true },
@@ -1208,11 +1211,11 @@
       if (type === 'Check-In') {
         btnIn.className = 'flex items-center justify-center gap-2 py-3 px-4 rounded-xl border-2 border-sip-orange bg-sip-orangeLight text-sip-orangeDark font-bold text-sm transition shadow-xs';
         btnOut.className = 'flex items-center justify-center gap-2 py-3 px-4 rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:border-slate-300 font-bold text-sm transition';
-        submitLabel.textContent = 'Log Check-In & Sync to Google Sheets';
+        submitLabel.textContent = 'Log Check-In';
       } else {
         btnOut.className = 'flex items-center justify-center gap-2 py-3 px-4 rounded-xl border-2 border-sip-red bg-red-50 text-sip-redDark font-bold text-sm transition shadow-xs';
         btnIn.className = 'flex items-center justify-center gap-2 py-3 px-4 rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:border-slate-300 font-bold text-sm transition';
-        submitLabel.textContent = 'Log Check-Out & Sync to Google Sheets';
+        submitLabel.textContent = 'Log Check-Out';
       }
     }
 
